@@ -463,12 +463,12 @@ body:has(.coordinacio-page) {
 }
 
 .coordinacio-page .eq-hero {
-  background: linear-gradient(135deg, #343b78, #6575bd);
+  background: linear-gradient(135deg, #8298d8, #b2c5ed);
 }
 
 .coordinacio-page .eq-eyebrow {
-  background: #e7dfff;
-  color: #343b78;
+  background: #f0edff;
+  color: #46558c;
 }
 
 .coordinacio-page .eq-hero h1 {
