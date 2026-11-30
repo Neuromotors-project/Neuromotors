@@ -453,3 +453,98 @@ body:has(.capacitats-perceptiu) {
   margin: 25px auto;
   border-radius: 18px;
 }
+
+/* =================================
+   ESTIL DE LA PÀGINA COORDINACIÓ
+================================= */
+
+body:has(.coordinacio-page) {
+  background: #f4f3fa;
+}
+
+.coordinacio-page .eq-hero {
+  background: linear-gradient(135deg, #343b78, #6575bd);
+}
+
+.coordinacio-page .eq-eyebrow {
+  background: #e7dfff;
+  color: #343b78;
+}
+
+.coordinacio-page .eq-hero h1 {
+  letter-spacing: 3px;
+}
+
+.coordinacio-page .eq-section {
+  margin: 55px auto;
+}
+
+.coordinacio-page .eq-section > h2 {
+  color: #343b78;
+  border-left: 6px solid #9a8bd8;
+  padding-left: 15px;
+}
+
+.coordinacio-page .eq-card {
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 8px 22px rgba(52, 59, 120, 0.09);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.coordinacio-page .eq-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 13px 28px rgba(52, 59, 120, 0.15);
+}
+
+.coordinacio-page .eq-yellow {
+  background: #fff5dc;
+}
+
+.coordinacio-page .eq-blue {
+  background: #e8edff;
+}
+
+.coordinacio-page .eq-card h3 {
+  color: #343b78;
+  margin-bottom: 14px;
+}
+
+.coordinacio-page .eq-card p,
+.coordinacio-page .eq-card li {
+  line-height: 1.7;
+  color: #34354b;
+}
+
+.coordinacio-page .eq-video {
+  width: 100%;
+  max-width: 850px;
+  display: block;
+  margin: 25px auto;
+  border-radius: 18px;
+}
+
+.coordinacio-page .eq-back {
+  background: #343b78;
+  color: white;
+  border-radius: 30px;
+  padding: 12px 24px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 25px 0;
+  transition: background 0.2s ease;
+}
+
+.coordinacio-page .eq-back:hover {
+  background: #6575bd;
+}
+
+@media (max-width: 700px) {
+  .coordinacio-page .eq-card {
+    padding: 20px;
+  }
+
+  .coordinacio-page .eq-section {
+    margin: 35px auto;
+  }
+}
