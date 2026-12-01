@@ -629,3 +629,31 @@ body:has(.coordinacio-page) {
 .coordinacio-page tr:nth-child(even) {
   background-color: #f0f2fb !important;
 }
+
+/* FORÇAR LES LÍNIES DE LES GRAELLES DE COORDINACIÓ */
+
+body .coordinacio-page .coord-table-wrapper table.coord-table {
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border: 2px solid #8298d8 !important;
+  background: #ffffff !important;
+}
+
+body .coordinacio-page .coord-table-wrapper table.coord-table th,
+body .coordinacio-page .coord-table-wrapper table.coord-table td {
+  border: 0 !important;
+  box-shadow: inset -1px -1px 0 #8298d8,
+              inset 1px 1px 0 #8298d8 !important;
+  padding: 14px !important;
+  vertical-align: top !important;
+}
+
+body .coordinacio-page .coord-table-wrapper table.coord-table th {
+  background: #8298d8 !important;
+  color: #ffffff !important;
+}
+
+body .coordinacio-page .coord-table-wrapper table.coord-table td {
+  background: #ffffff !important;
+  color: #34354b !important;
+}
