@@ -549,41 +549,27 @@ body:has(.coordinacio-page) {
   }
 
 
-/* SEPARACIÓ VISIBLE DE LES CEL·LES */
 
-.coordinacio-page .coord-table {
-  border-collapse: separate !important;
-  border-spacing: 2px !important;
-  background-color: #8298d8 !important;
-  width: 100% !important;
+/* SEPARADORS DE LES GRAELLES DE COORDINACIÓ */
+
+html body main.coordinacio-page table.coord-table {
+  border-collapse: collapse !important;
+  border-spacing: 0 !important;
 }
 
-.coordinacio-page .coord-table th,
-.coordinacio-page .coord-table td {
-  border: none !important;
+html body main.coordinacio-page table.coord-table tr {
+  border-bottom: 3px solid #8298d8 !important;
+}
+
+html body main.coordinacio-page table.coord-table th,
+html body main.coordinacio-page table.coord-table td {
+  border-right: 3px solid #8298d8 !important;
+  border-bottom: 3px solid #8298d8 !important;
   outline: 1px solid #8298d8 !important;
-  background-clip: padding-box !important;
   padding: 14px !important;
 }
 
-.coordinacio-page .coord-table th {
-  background-color: #8298d8 !important;
-  color: white !important;
-}
-
-.coordinacio-page .coord-table td {
-  background-color: white !important;
-  color: #34354b !important;
-}
-
-/* LÍNIES DE LES TAULES DE COORDINACIÓ */
-
-.coordinacio-page .coord-table {
-  border-collapse: collapse !important;
-  border: 3px solid red !important;
-}
-
-.coordinacio-page .coord-table th,
-.coordinacio-page .coord-table td {
-  border: 3px solid red !important;
+html body main.coordinacio-page table.coord-table th:last-child,
+html body main.coordinacio-page table.coord-table td:last-child {
+  border-right: 0 !important;
 }
