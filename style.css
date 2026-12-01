@@ -549,6 +549,7 @@ body:has(.coordinacio-page) {
   }
 
   
+
 /* TAULES DE COORDINACIÓ */
 
 .coordinacio-page .coord-table-wrapper {
@@ -565,6 +566,7 @@ body:has(.coordinacio-page) {
   background: white;
   color: #34354b;
   font-size: 14px;
+  border: 2px solid #8298d8;
 }
 
 .coordinacio-page .coord-table th {
@@ -572,11 +574,12 @@ body:has(.coordinacio-page) {
   color: white;
   padding: 15px 12px;
   text-align: left;
+  border: 1px solid #6575bd;
 }
 
 .coordinacio-page .coord-table td {
   padding: 13px 12px;
-  border-bottom: 1px solid #e1e4f0;
+  border: 1px solid #c5cce2;
   vertical-align: top;
   line-height: 1.6;
 }
@@ -593,6 +596,5 @@ body:has(.coordinacio-page) {
   background: #e8edff;
   color: #343b78;
   padding: 16px 12px;
-}
-
+  border: 1px solid #c5cce2;
 }
