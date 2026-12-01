@@ -599,61 +599,37 @@ body:has(.coordinacio-page) {
   border: 1px solid #c5cce2;
 }
 
-/* LÍNIES VISIBLES A LES TAULES DE COORDINACIÓ */
+/* GRAELLES DE COORDINACIÓ: SEPARACIÓ DE FILES I COLUMNES */
 
-.coordinacio-page table,
-.coordinacio-page th,
-.coordinacio-page td {
-  border: 2px solid #8298d8 !important;
-  border-collapse: collapse !important;
+.coordinacio-page .coord-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
 }
 
-.coordinacio-page table {
+.coordinacio-page table.coord-table {
   width: 100% !important;
   border-collapse: collapse !important;
-  background-color: white !important;
-}
-
-.coordinacio-page th {
-  background-color: #8298d8 !important;
-  color: white !important;
-  padding: 14px !important;
-}
-
-.coordinacio-page td {
-  padding: 12px !important;
-  color: #34354b !important;
-  vertical-align: top !important;
-}
-
-.coordinacio-page tr:nth-child(even) {
-  background-color: #f0f2fb !important;
-}
-
-/* FORÇAR LES LÍNIES DE LES GRAELLES DE COORDINACIÓ */
-
-body .coordinacio-page .coord-table-wrapper table.coord-table {
-  border-collapse: separate !important;
-  border-spacing: 0 !important;
-  border: 2px solid #8298d8 !important;
+  border: 2px solid #343b78 !important;
   background: #ffffff !important;
 }
 
-body .coordinacio-page .coord-table-wrapper table.coord-table th,
-body .coordinacio-page .coord-table-wrapper table.coord-table td {
-  border: 0 !important;
-  box-shadow: inset -1px -1px 0 #8298d8,
-              inset 1px 1px 0 #8298d8 !important;
+.coordinacio-page table.coord-table th,
+.coordinacio-page table.coord-table td {
+  border: 2px solid #8298d8 !important;
   padding: 14px !important;
+  text-align: left !important;
   vertical-align: top !important;
 }
 
-body .coordinacio-page .coord-table-wrapper table.coord-table th {
-  background: #8298d8 !important;
+.coordinacio-page table.coord-table th {
+  background-color: #8298d8 !important;
   color: #ffffff !important;
 }
 
-body .coordinacio-page .coord-table-wrapper table.coord-table td {
-  background: #ffffff !important;
-  color: #34354b !important;
+.coordinacio-page table.coord-table tbody tr:nth-child(even) td {
+  background-color: #f0f2fb !important;
+}
+
+.coordinacio-page table.coord-table tbody tr:nth-child(odd) td {
+  background-color: #ffffff !important;
 }
