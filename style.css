@@ -547,4 +547,52 @@ body:has(.coordinacio-page) {
   .coordinacio-page .eq-section {
     margin: 35px auto;
   }
+
+  
+/* TAULES DE COORDINACIÓ */
+
+.coordinacio-page .coord-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+  border-radius: 14px;
+}
+
+.coordinacio-page .coord-table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  background: white;
+  color: #34354b;
+  font-size: 14px;
+}
+
+.coordinacio-page .coord-table th {
+  background: #8298d8;
+  color: white;
+  padding: 15px 12px;
+  text-align: left;
+}
+
+.coordinacio-page .coord-table td {
+  padding: 13px 12px;
+  border-bottom: 1px solid #e1e4f0;
+  vertical-align: top;
+  line-height: 1.6;
+}
+
+.coordinacio-page .coord-table tbody tr:nth-child(even) {
+  background: #f0f2fb;
+}
+
+.coordinacio-page .coord-table tbody tr:hover {
+  background: #e5eaff;
+}
+
+.coordinacio-page .coord-table tfoot td {
+  background: #e8edff;
+  color: #343b78;
+  padding: 16px 12px;
+}
+
 }
