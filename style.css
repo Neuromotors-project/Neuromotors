@@ -548,88 +548,30 @@ body:has(.coordinacio-page) {
     margin: 35px auto;
   }
 
-  
 
-/* TAULES DE COORDINACIÓ */
-
-.coordinacio-page .coord-table-wrapper {
-  width: 100%;
-  overflow-x: auto;
-  margin-top: 20px;
-  border-radius: 14px;
-}
+/* SEPARACIÓ VISIBLE DE LES CEL·LES */
 
 .coordinacio-page .coord-table {
-  width: 100%;
-  min-width: 700px;
-  border-collapse: collapse;
-  background: white;
-  color: #34354b;
-  font-size: 14px;
-  border: 2px solid #8298d8;
+  border-collapse: separate !important;
+  border-spacing: 2px !important;
+  background-color: #8298d8 !important;
+  width: 100% !important;
+}
+
+.coordinacio-page .coord-table th,
+.coordinacio-page .coord-table td {
+  border: none !important;
+  outline: 1px solid #8298d8 !important;
+  background-clip: padding-box !important;
+  padding: 14px !important;
 }
 
 .coordinacio-page .coord-table th {
-  background: #8298d8;
-  color: white;
-  padding: 15px 12px;
-  text-align: left;
-  border: 1px solid #6575bd;
+  background-color: #8298d8 !important;
+  color: white !important;
 }
 
 .coordinacio-page .coord-table td {
-  padding: 13px 12px;
-  border: 1px solid #c5cce2;
-  vertical-align: top;
-  line-height: 1.6;
-}
-
-.coordinacio-page .coord-table tbody tr:nth-child(even) {
-  background: #f0f2fb;
-}
-
-.coordinacio-page .coord-table tbody tr:hover {
-  background: #e5eaff;
-}
-
-.coordinacio-page .coord-table tfoot td {
-  background: #e8edff;
-  color: #343b78;
-  padding: 16px 12px;
-  border: 1px solid #c5cce2;
-}
-
-/* GRAELLES DE COORDINACIÓ: SEPARACIÓ DE FILES I COLUMNES */
-
-.coordinacio-page .coord-table-wrapper {
-  width: 100%;
-  overflow-x: auto;
-}
-
-.coordinacio-page table.coord-table {
-  width: 100% !important;
-  border-collapse: collapse !important;
-  border: 2px solid #343b78 !important;
-  background: #ffffff !important;
-}
-
-.coordinacio-page table.coord-table th,
-.coordinacio-page table.coord-table td {
-  border: 2px solid #8298d8 !important;
-  padding: 14px !important;
-  text-align: left !important;
-  vertical-align: top !important;
-}
-
-.coordinacio-page table.coord-table th {
-  background-color: #8298d8 !important;
-  color: #ffffff !important;
-}
-
-.coordinacio-page table.coord-table tbody tr:nth-child(even) td {
-  background-color: #f0f2fb !important;
-}
-
-.coordinacio-page table.coord-table tbody tr:nth-child(odd) td {
-  background-color: #ffffff !important;
+  background-color: white !important;
+  color: #34354b !important;
 }
