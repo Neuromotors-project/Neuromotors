@@ -598,3 +598,34 @@ body:has(.coordinacio-page) {
   padding: 16px 12px;
   border: 1px solid #c5cce2;
 }
+
+/* LÍNIES VISIBLES A LES TAULES DE COORDINACIÓ */
+
+.coordinacio-page table,
+.coordinacio-page th,
+.coordinacio-page td {
+  border: 2px solid #8298d8 !important;
+  border-collapse: collapse !important;
+}
+
+.coordinacio-page table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  background-color: white !important;
+}
+
+.coordinacio-page th {
+  background-color: #8298d8 !important;
+  color: white !important;
+  padding: 14px !important;
+}
+
+.coordinacio-page td {
+  padding: 12px !important;
+  color: #34354b !important;
+  vertical-align: top !important;
+}
+
+.coordinacio-page tr:nth-child(even) {
+  background-color: #f0f2fb !important;
+}
