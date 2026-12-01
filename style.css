@@ -575,3 +575,15 @@ body:has(.coordinacio-page) {
   background-color: white !important;
   color: #34354b !important;
 }
+
+/* LÍNIES DE LES TAULES DE COORDINACIÓ */
+
+.coordinacio-page .coord-table {
+  border-collapse: collapse !important;
+  border: 3px solid red !important;
+}
+
+.coordinacio-page .coord-table th,
+.coordinacio-page .coord-table td {
+  border: 3px solid red !important;
+}
