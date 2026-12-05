@@ -741,7 +741,22 @@ body .hm-hero-image img {
     width: 110px;
   }
 }
+/* MIDA DE LA REPRESENTACIÓ GRÀFICA */
+.hm-diagram {
+  width: 100%;
+  max-width: 750px;
+  margin: 25px auto;
+  text-align: center;
+}
 
+.hm-diagram-image {
+  display: block;
+  width: 100%;
+  max-width: 750px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
 
 
 
