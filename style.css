@@ -522,6 +522,7 @@ body:has(.capacitats-perceptiu) {
   border-radius: 18px;
 }
 
+
 /* =================================
    ESTIL DE LA PÀGINA COORDINACIÓ
 ================================= */
@@ -530,8 +531,37 @@ body:has(.coordinacio-page) {
   background: #f4f3fa;
 }
 
+/* CAPÇALERA */
+
 .coordinacio-page .eq-hero {
   background: linear-gradient(135deg, #8298d8, #b2c5ed);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 210px;
+  align-items: center;
+  column-gap: 35px;
+}
+
+.coordinacio-page .eq-hero-content {
+  min-width: 0;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.coordinacio-page .eq-hero-image {
+  width: 210px;
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.coordinacio-page .eq-hero-image img {
+  display: block;
+  width: 210px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
 .coordinacio-page .eq-eyebrow {
@@ -543,6 +573,8 @@ body:has(.coordinacio-page) {
   letter-spacing: 3px;
 }
 
+/* SECCIONS */
+
 .coordinacio-page .eq-section {
   margin: 55px auto;
 }
@@ -552,6 +584,8 @@ body:has(.coordinacio-page) {
   border-left: 6px solid #9a8bd8;
   padding-left: 15px;
 }
+
+/* TARGETES */
 
 .coordinacio-page .eq-card {
   border-radius: 20px;
@@ -584,6 +618,8 @@ body:has(.coordinacio-page) {
   color: #34354b;
 }
 
+/* VÍDEOS */
+
 .coordinacio-page .eq-video {
   width: 100%;
   max-width: 850px;
@@ -591,6 +627,8 @@ body:has(.coordinacio-page) {
   margin: 25px auto;
   border-radius: 18px;
 }
+
+/* BOTÓ DE TORNAR */
 
 .coordinacio-page .eq-back {
   background: #343b78;
@@ -607,6 +645,20 @@ body:has(.coordinacio-page) {
   background: #6575bd;
 }
 
+/* ADAPTACIÓ A MÒBILS */
+
+@media (max-width: 768px) {
+  .coordinacio-page .eq-hero {
+    grid-template-columns: minmax(0, 1fr) 130px;
+    column-gap: 12px;
+  }
+
+  .coordinacio-page .eq-hero-image,
+  .coordinacio-page .eq-hero-image img {
+    width: 130px;
+  }
+}
+
 @media (max-width: 700px) {
   .coordinacio-page .eq-card {
     padding: 20px;
@@ -615,8 +667,7 @@ body:has(.coordinacio-page) {
   .coordinacio-page .eq-section {
     margin: 35px auto;
   }
-
-
+}
 
 /* SEPARADORS DE LES GRAELLES DE COORDINACIÓ */
 
