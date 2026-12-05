@@ -743,21 +743,21 @@ body .hm-hero-image img {
 }
 /* MIDA DE LA REPRESENTACIÓ GRÀFICA */
 .hm-diagram {
-  width: 100%;
-  max-width: 750px;
-  margin: 25px auto;
-  text-align: center;
+  width: 100% !important;
+  max-width: 600px !important;
+  margin: 25px auto !important;
+  overflow: hidden !important;
 }
 
-.hm-diagram-image {
-  display: block;
-  width: 100%;
-  max-width: 750px;
-  height: auto;
-  object-fit: contain;
-  margin: 0 auto;
+.hm-diagram img.hm-diagram-image {
+  display: block !important;
+  width: 100% !important;
+  max-width: 600px !important;
+  height: auto !important;
+  max-height: 500px !important;
+  object-fit: contain !important;
+  margin: 0 auto !important;
 }
-
 
 
 
