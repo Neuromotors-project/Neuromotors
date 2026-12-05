@@ -662,16 +662,16 @@ header.eq-hero > .eq-hero-content {
 
 header.eq-hero > .eq-hero-image {
     display: block !important;
-    flex: 0 0 140px !important;
-    width: 140px !important;
+    flex: 0 0 180px !important;
+    width: 180px !important;
     max-width: 140px !important;
     margin: 0 !important;
 }
 
 header.eq-hero > .eq-hero-image img {
     display: block !important;
-    width: 140px !important;
-    max-width: 140px !important;
+    width: 180px !important;
+    max-width: 180px !important;
     height: auto !important;
     margin: 0 auto !important;
     object-fit: contain !important;
@@ -684,12 +684,12 @@ header.eq-hero > .eq-hero-image img {
 
     header.eq-hero > .eq-hero-image {
         flex: none !important;
-        width: 120px !important;
-        max-width: 120px !important;
+        width: 180px !important;
+        max-width: 180px !important;
     }
 
     header.eq-hero > .eq-hero-image img {
-        width: 120px !important;
-        max-width: 120px !important;
+        width: 180px !important;
+        max-width: 180px !important;
     }
 }
