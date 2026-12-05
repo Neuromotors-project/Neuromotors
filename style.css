@@ -329,52 +329,44 @@ body:has(.capacitats-perceptiu) {
 
 /* PORTADA INICIAL - EQUILIBRI */
 
-
-/* PORTADA INICIAL - EQUILIBRI */
-
 .eq-hero {
   max-width: 1200px;
   margin: 35px auto 75px;
-  padding: 55px 55px;
+  padding: 45px 55px;
   box-sizing: border-box;
   border-radius: 35px;
   background: linear-gradient(135deg, #d8eae7 0%, #c9e0dc 100%);
   overflow: hidden;
 
-  display: flex;
-  flex-direction: row;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 180px;
   align-items: center;
-  justify-content: space-between;
-  gap: 35px;
+  column-gap: 35px;
 }
 
 .eq-hero-content {
-  flex: 1;
   min-width: 0;
   max-width: none;
+  grid-column: 1;
+  grid-row: 1;
 }
 
-/* IMATGE DE LA CAPÇALERA */
 .eq-hero-image {
-  flex: 0 0 220px;
-  width: 220px;
+  width: 180px;
+  grid-column: 2;
+  grid-row: 1;
   display: flex;
-  align-items: center;
   justify-content: center;
+  align-items: center;
 }
 
 .eq-hero-image img {
   display: block;
-  width: 220px;
+  width: 180px;
   max-width: 100%;
   height: auto;
   object-fit: contain;
 }
-
-.eq-hero h1 {
-  text-align: left;
-}
-
 
 .eq-eyebrow {
   display: inline-block;
@@ -394,6 +386,7 @@ body:has(.capacitats-perceptiu) {
   line-height: 1;
   margin: 0 0 15px;
   letter-spacing: -2px;
+  text-align: left;
 }
 
 .eq-hero h2 {
@@ -436,6 +429,34 @@ body:has(.capacitats-perceptiu) {
 .eq-hero-item strong {
   color: #263b36;
   font-size: 1.15rem;
+}
+
+/* ADAPTACIÓ A PANTALLES PETITES */
+@media (max-width: 768px) {
+  .eq-hero {
+    margin: 20px 15px 50px;
+    padding: 35px 25px;
+    grid-template-columns: minmax(0, 1fr) 110px;
+    column-gap: 12px;
+  }
+
+  .eq-hero-image {
+    width: 110px;
+  }
+
+  .eq-hero-image img {
+    width: 110px;
+  }
+
+  .eq-hero-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .eq-hero-item {
+    min-width: 0;
+    padding: 13px;
+  }
 }
 
 
