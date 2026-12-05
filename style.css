@@ -329,19 +329,52 @@ body:has(.capacitats-perceptiu) {
 
 /* PORTADA INICIAL - EQUILIBRI */
 
+
+/* PORTADA INICIAL - EQUILIBRI */
+
 .eq-hero {
   max-width: 1200px;
   margin: 35px auto 75px;
-  padding: 65px 55px;
+  padding: 55px 55px;
   box-sizing: border-box;
   border-radius: 35px;
   background: linear-gradient(135deg, #d8eae7 0%, #c9e0dc 100%);
   overflow: hidden;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
 }
 
 .eq-hero-content {
-  max-width: 850px;
+  flex: 1;
+  min-width: 0;
+  max-width: none;
 }
+
+/* IMATGE DE LA CAPÇALERA */
+.eq-hero-image {
+  flex: 0 0 220px;
+  width: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eq-hero-image img {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.eq-hero h1 {
+  text-align: left;
+}
+
 
 .eq-eyebrow {
   display: inline-block;
@@ -405,11 +438,14 @@ body:has(.capacitats-perceptiu) {
   font-size: 1.15rem;
 }
 
+
 @media (max-width: 768px) {
   .eq-hero {
     margin: 20px 15px 50px;
     padding: 40px 25px;
     border-radius: 25px;
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .eq-hero-info {
@@ -420,7 +456,18 @@ body:has(.capacitats-perceptiu) {
   .eq-hero-item {
     min-width: 0;
   }
+
+  .eq-hero-image {
+    width: 150px;
+    flex: 0 0 150px;
+    align-self: center;
+  }
+
+  .eq-hero-image img {
+    width: 150px;
+  }
 }
+
 
 .eq-back a:hover {
   text-decoration: underline;
