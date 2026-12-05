@@ -573,3 +573,50 @@ html body main.coordinacio-page table.coord-table th:last-child,
 html body main.coordinacio-page table.coord-table td:last-child {
   border-right: 0 !important;
 }
+
+/* IMATGES DE LES CAPÇALERES */
+
+.eq-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.eq-hero-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.eq-hero-image {
+    flex: 0 0 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.eq-hero-image img {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* ADAPTACIÓ A MÒBILS */
+
+@media (max-width: 700px) {
+    .eq-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .eq-hero-image {
+        flex: none;
+        width: 190px;
+    }
+
+    .eq-hero-image img {
+        max-width: 190px;
+    }
+}
