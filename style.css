@@ -339,7 +339,7 @@ body:has(.capacitats-perceptiu) {
   overflow: hidden;
 
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 210px;
+  grid-template-columns: minmax(0, 1fr) 240px;
   align-items: center;
   column-gap: 35px;
 }
@@ -352,7 +352,7 @@ body:has(.capacitats-perceptiu) {
 }
 
 .eq-hero-image {
-  width: 210px;
+  width: 240px;
   grid-column: 2;
   grid-row: 1;
   display: flex;
@@ -362,7 +362,7 @@ body:has(.capacitats-perceptiu) {
 
 .eq-hero-image img {
   display: block;
-  width: 210px;
+  width: 240px;
   max-width: 100%;
   height: auto;
   object-fit: contain;
