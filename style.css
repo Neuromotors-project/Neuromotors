@@ -574,13 +574,13 @@ html body main.coordinacio-page table.coord-table td:last-child {
   border-right: 0 !important;
 }
 
-/* IMATGES DE LES CAPÇALERES */
 
+/* DISTRIBUCIÓ DE LA CAPÇALERA */
 .eq-hero {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 30px;
+    gap: 20px;
 }
 
 .eq-hero-content {
@@ -589,7 +589,8 @@ html body main.coordinacio-page table.coord-table td:last-child {
 }
 
 .eq-hero-image {
-    flex: 0 0 260px;
+    flex: 0 0 160px;
+    width: 160px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -598,25 +599,24 @@ html body main.coordinacio-page table.coord-table td:last-child {
 .eq-hero-image img {
     display: block;
     width: 100%;
-    max-width: 260px;
+    max-width: 160px;
     height: auto;
     object-fit: contain;
 }
 
-/* ADAPTACIÓ A MÒBILS */
-
+/* VERSIÓ MÒBIL */
 @media (max-width: 700px) {
     .eq-hero {
         flex-direction: column;
-        text-align: center;
+        gap: 10px;
     }
 
     .eq-hero-image {
         flex: none;
-        width: 190px;
+        width: 120px;
     }
 
     .eq-hero-image img {
-        max-width: 190px;
+        max-width: 120px;
     }
 }
