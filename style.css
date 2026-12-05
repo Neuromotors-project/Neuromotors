@@ -339,7 +339,7 @@ body:has(.capacitats-perceptiu) {
   overflow: hidden;
 
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 180px;
+  grid-template-columns: minmax(0, 1fr) 210px;
   align-items: center;
   column-gap: 35px;
 }
@@ -352,7 +352,7 @@ body:has(.capacitats-perceptiu) {
 }
 
 .eq-hero-image {
-  width: 180px;
+  width: 210px;
   grid-column: 2;
   grid-row: 1;
   display: flex;
@@ -362,7 +362,7 @@ body:has(.capacitats-perceptiu) {
 
 .eq-hero-image img {
   display: block;
-  width: 180px;
+  width: 210px;
   max-width: 100%;
   height: auto;
   object-fit: contain;
@@ -436,16 +436,16 @@ body:has(.capacitats-perceptiu) {
   .eq-hero {
     margin: 20px 15px 50px;
     padding: 35px 25px;
-    grid-template-columns: minmax(0, 1fr) 110px;
+    grid-template-columns: minmax(0, 1fr) 130px;
     column-gap: 12px;
   }
 
   .eq-hero-image {
-    width: 110px;
+    width: 130px;
   }
 
   .eq-hero-image img {
-    width: 110px;
+    width: 130px;
   }
 
   .eq-hero-info {
