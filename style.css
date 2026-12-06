@@ -760,4 +760,68 @@ body .hm-hero-image img {
 }
 
 
+/* =================================
+   DIARI D'APRENENTATGE
+================================= */
+
+/* Nou cercle a la pàgina principal */
+.bubble-diary {
+  background: var(--lilac);
+  left: 72%;
+  top: 42%;
+  border-radius: 48% 52% 43% 57%;
+  animation-delay: -3.5s;
+  rotate: 6deg;
+}
+
+/* Disseny de les entrades del diari */
+.diary-list {
+  display: grid;
+  gap: 22px;
+  margin: 55px 0 35px;
+}
+
+.diary-entry {
+  background: #e0ccef;
+  padding: 28px 32px;
+  border-radius: 25px 38px 25px 35px;
+}
+
+.diary-week {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+  color: #665276;
+}
+
+.diary-entry h2 {
+  font: 600 1.45rem "Space Grotesk", sans-serif;
+  letter-spacing: -0.03em;
+  margin: 0 0 14px;
+}
+
+.diary-entry p {
+  line-height: 1.85;
+  color: #4f4b53;
+  margin: 0;
+}
+
+/* Adaptació a mòbils */
+@media (max-width: 760px) {
+  .bubble-diary {
+    left: 1%;
+    top: 38%;
+  }
+
+  .diary-entry {
+    padding: 23px 20px;
+  }
+
+  .diary-entry h2 {
+    font-size: 1.2rem;
+  }
+}
+
 
