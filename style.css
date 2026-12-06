@@ -760,46 +760,93 @@ body .hm-hero-image img {
 }
 
 
+
 /* =================================
    DIARI D'APRENENTATGE
 ================================= */
 
-/* Nou cercle a la pàgina principal */
+/* Cercle del diari a la pàgina principal */
 .bubble-diary {
   background: var(--lilac);
+  color: #292333;
   left: 72%;
-  top: 42%;
-  border-radius: 48% 52% 43% 57%;
+  top: 48%;
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  z-index: 3;
   animation-delay: -3.5s;
   rotate: 6deg;
 }
 
-/* Disseny de les entrades del diari */
+.bubble-diary b {
+  color: #292333;
+}
+
+/* Capçalera de la pàgina del diari */
+.diary-page .page-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #e5d5f1;
+  color: #59446d;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  margin-bottom: 25px;
+}
+
+.diary-page .lead {
+  max-width: 680px;
+  background: #fff0d2;
+  padding: 22px 26px;
+  border-radius: 8px 24px 8px 24px;
+  line-height: 1.7;
+}
+
+/* Entrades del diari */
 .diary-list {
   display: grid;
-  gap: 22px;
-  margin: 55px 0 35px;
+  gap: 24px;
+  margin: 55px 0 40px;
 }
 
 .diary-entry {
-  background: #e0ccef;
-  padding: 28px 32px;
-  border-radius: 25px 38px 25px 35px;
+  background: #e5d5f1;
+  padding: 30px 34px;
+  border-radius: 8px 28px 8px 28px;
+  border-left: 7px solid #aa83c8;
+  box-shadow: 0 5px 18px rgba(50, 35, 65, 0.07);
+}
+
+.diary-entry:nth-child(even) {
+  background: #dce8f8;
+  border-left-color: #8298d8;
+}
+
+.diary-entry:nth-child(3n) {
+  background: #e1efdf;
+  border-left-color: #91b58b;
 }
 
 .diary-week {
   display: inline-block;
+  background: rgba(255,255,255,0.65);
+  color: #55436a;
+  padding: 7px 12px;
+  border-radius: 5px;
   font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 1.5px;
-  margin-bottom: 12px;
-  color: #665276;
+  letter-spacing: 1.3px;
+  margin-bottom: 15px;
 }
 
 .diary-entry h2 {
-  font: 600 1.45rem "Space Grotesk", sans-serif;
-  letter-spacing: -0.03em;
-  margin: 0 0 14px;
+  font: 600 1.4rem/1.2 "Space Grotesk", sans-serif;
+  margin: 0 0 16px;
+  color: #292333;
 }
 
 .diary-entry p {
@@ -811,8 +858,10 @@ body .hm-hero-image img {
 /* Adaptació a mòbils */
 @media (max-width: 760px) {
   .bubble-diary {
-    left: 1%;
-    top: 38%;
+    left: 2%;
+    top: 55%;
+    width: 112px;
+    height: 112px;
   }
 
   .diary-entry {
@@ -822,6 +871,11 @@ body .hm-hero-image img {
   .diary-entry h2 {
     font-size: 1.2rem;
   }
+
+  .diary-page .lead {
+    padding: 18px;
+  }
 }
+
 
 
