@@ -766,27 +766,39 @@ body .hm-hero-image img {
    DIARI D'APRENENTATGE - ESTIL DEFINITIU
 ================================= */
 
-/* Cercle del diari a la pàgina principal */
+
+/* CERCLE DEFORMAT DEL DIARI */
 .bubble-diary {
   background: var(--green);
   color: #263d2b;
-  left: 78%;
-  top: 52%;
+  left: 48%;
+  top: 65%;
   width: 145px;
   height: 145px;
-  border-radius: 50%;
+  border-radius: 43% 57% 62% 38% / 55% 42% 58% 45%;
   z-index: 3;
   animation-delay: -3.5s;
-  rotate: 6deg;
+  rotate: -8deg;
 }
 
 .bubble-diary b {
   color: #263d2b;
 }
 
+@media (max-width: 760px) {
+  .bubble-diary {
+    left: 50%;
+    top: 70%;
+    width: 112px;
+    height: 112px;
+    transform: translateX(-50%);
+  }
 
+  .bubble-diary:hover {
+    transform: translateX(-50%) scale(1.06);
+  }
+}
 
-/* CAPÇALERA ÚNICA DEL DIARI */
 
 /* CAPÇALERA ÚNICA DEL DIARI */
 .diary-page .page-kicker {
