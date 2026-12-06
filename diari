@@ -1,0 +1,93 @@
+
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diari d'aprenentatge — NEUROMOTORS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">NEURO<span>MOTORS</span><i>✳</i></a>
+  <a class="back-link" href="index.html">← TORNAR AL MAPA</a>
+</header>
+
+<main class="subpage diary-page">
+
+  <div class="page-kicker">
+    <span>07 / REFLEXIÓ I APRENENTATGE</span>
+    <span class="kicker-dot dot-lilac"></span>
+  </div>
+
+  <h1>Diari<br>d'<em>aprenentatge.</em></h1>
+
+  <p class="lead">
+    Un recull de les experiències, reflexions i aprenentatges
+    que hem anat construint al llarg de les setmanes.
+  </p>
+
+  <div class="diary-list">
+
+    <article class="diary-entry">
+      <span class="diary-week">SETMANA 1</span>
+      <h2>Presentació</h2>
+    </article>
+
+    <article class="diary-entry">
+      <span class="diary-week">SETMANA 2</span>
+      <h2>Ens adonem que no tenim ni idea del que és la motricitat</h2>
+      <p>Només començar la sessió teòrica, en Raimon ens ha fet anotar el que enteníem cadascun de nosaltres per motricitat, moment en el qual els 4 membres del grup ens hem mirat i ens hem quedat en blanc. Nosaltres havíem escoltat parlar del terme motricitat i sempre l’havíem relacionat amb la pràctica d’activitat física, però cap de nosaltres ha sigut capaç de descriure-la. Després, amb les múltiples repeticions del Raimon al llarg de la setmana, hem acabat interioritzant que aquesta es refereix a tota dimensió corporal humana de caràcter cinèsic, simbòlic i cognoscitiu, és a dir, la motricitat és un món molt ampli.</p>
+    </article>
+
+    <article class="diary-entry">
+      <span class="diary-week">SETMANES 3 I 4</span>
+      <h2>Necessitat de maduració per aprendre</h2>
+      <p>Sovint, els entrenadors esportius d’etapes més primerenques (segona i tercera infància) tracten d’ensenyar als seus jugadors/es capacitats i estratègies per tal que millorin en la pràctica d’aquell esport. No obstant, molts d’ells, quan veuen que els seus jugadors/es no realitzen correctament les seves tasques o, directament, no les entenen, s’enfaden i li fan passar una mala estona al participant. Nosaltres ho hem relacionat amb la relació entre maduració, aprenentatge i desenvolupament de Piaget, ja que el que passa en aquests casos és que els jugadors/es no tenen la maduració biològica per tal de fer front a aquestes tasques, el que significa una pèrdua de temps.</p>
+    </article>
+
+    <article class="diary-entry">
+      <span class="diary-week">SETMANA 5</span>
+      <h2>Associació amb psicologia: relació de la imatge corporal amb l’autoestima</h2>
+      <p>Aquesta setmana hem fet una associació amb la matèria de psicologia d’un dels aspectes tractats, la imatge corporal (conjunt d’idees i concepcions que tenim del nostre cos). Aquesta, com bé ens ha explicat en Carles (professor de psicologia), és clau en la majoria de persones per tenir una bona autoestima, ja que una mala imatge corporal pot generar estrès, inseguretat i, fins i tot, rebuig cap al propi cos.</p>
+    </article>
+
+    <article class="diary-entry">
+      <span class="diary-week">SETMANA 6</span>
+      <h2>Ens adonem de la dificultat dels infants per posar-se dempeus</h2>
+      <p>En la visita de la Teresa Godall hem realitzat diferents tasques per tal de posar-nos en la pell d’un infant en els seus primers mesos de vida. Una de les tasques que hem realitzat ha sigut tractar de posar-nos dempeus, però tenint en compte que, aquests, no tenen força abdominal. Mai ens havíem aturat a pensar en la dificultat que tenen els nadons per tal d’aixer-se, ja que fer-ho sense utilitzar la força abdominal té un nivell de dificultat molt elevat. És per això que, com bé diu la Teresa Godall, l’única manera que tenen de posar-se dempeus és amb la posició de l’ós.</p>
+    </article>
+
+    <article class="diary-entry">
+      <span class="diary-week">SETMANA 7</span>
+      <h2>Format del futbol formatiu alemany</h2>
+      <p>Ens ha cridat molt l’atenció el format que ha adoptat Alemanya per formar als nens i nenes que practiquen futbol, ja que se surt completament del format tradicional i dona un gir de 360º a la visió que molta gent té del futbol. Aquest model busca la diversió dels infants i no pas la competitivitat per guanyar, ja que no tenen àrbitres, no hi ha classificació i la participació de l’entrenador és mínima. A més, solventa un problema molt comú que hi ha al futbol base i del que ningú parla, la manca de participació d’alguns jugadors/es, els quals pràcticament no toquen la pilota en tot el partit. Això ho fa a través de partits amb menys jugadors/es al terreny de joc i amb un espai més reduït.</p>
+    </article>
+
+    <article class="diary-entry">
+      <span class="diary-week">SETMANA 8</span>
+      <h2>Setmana formativa</h2>
+    </article>
+
+    <article class="diary-entry">
+      <span class="diary-week">SETMANA 9</span>
+      <h2>Associació amb anatomia: equilibri de la zona lumbar</h2>
+      <p>En l’apartat de l’equilibri hem fet una associació amb la matèria d’anatomia, ja que el punt on es concentra el pes de tot el cos es troba a les vèrtebres L4 i L5. Fa unes setmanes, a anatomia, en Blai (professor) ens va parlar de la importància de mantenir una correcta postura corporal, ja que sinó podem patir afectacions de la columna, com hiperlordossi (augment excesiu de la curvatura natural cap a dins de la columna vertebral). Aquest problema, si ho relacionem amb el tema tractat a motricitat, també afectaria a l’equilibri de tot el cos, ja que a les lumbars es troba el centre de gravetat anomenat anteriorment.</p>
+    </article>
+
+  </div>
+
+  <a class="next-page" href="index.html">
+    TORNAR AL MAPA CENTRAL <span>↗</span>
+  </a>
+
+</main>
+
+<footer>
+  <span>NEUROMOTORS ©</span>
+  <a href="index.html">TORNAR A L'INICI ↑</a>
+</footer>
+
+</body>
+</html>
