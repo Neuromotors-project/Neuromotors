@@ -877,5 +877,140 @@ body .hm-hero-image img {
   }
 }
 
+/* =================================
+   NOU DISSENY DEL DIARI
+================================= */
+
+/* CAPÇALERA EN FORMA DE RECTANGLE */
+.diary-page .page-kicker {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: 14px;
+  background: #d9c4eb;
+  color: #49365e;
+  padding: 15px 24px;
+  border-radius: 6px 22px 6px 22px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 28px;
+  box-shadow: 5px 5px 0 #b99bd2;
+}
+
+.diary-page .page-kicker .kicker-dot {
+  background: #8d68ad;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+
+.diary-page h1 {
+  margin-top: 15px;
+  margin-bottom: 24px;
+}
+
+.diary-page .lead {
+  max-width: 720px;
+  background: #fff0cf;
+  border-left: 7px solid #e8bd62;
+  padding: 22px 26px;
+  border-radius: 5px 22px 5px 22px;
+  line-height: 1.75;
+}
+
+/* TARGETES DE LES SETMANES */
+.diary-list {
+  display: grid;
+  gap: 25px;
+  margin: 55px 0 40px;
+}
+
+.diary-entry {
+  padding: 30px 34px;
+  border-radius: 7px 28px 7px 28px;
+  box-shadow: 5px 6px 0 rgba(40, 35, 50, 0.08);
+  border-left: 8px solid;
+}
+
+/* Setmana 1: lila */
+.diary-entry:nth-child(1),
+.diary-entry:nth-child(6) {
+  background: #e5d5f1;
+  border-left-color: #aa83c8;
+}
+
+/* Setmana 2 i 7: blau */
+.diary-entry:nth-child(2),
+.diary-entry:nth-child(7) {
+  background: #dce8f8;
+  border-left-color: #8298d8;
+}
+
+/* Setmanes 3 i 8: verd */
+.diary-entry:nth-child(3),
+.diary-entry:nth-child(8) {
+  background: #e1efdf;
+  border-left-color: #91b58b;
+}
+
+/* Setmana 4 i 9: groc */
+.diary-entry:nth-child(4),
+.diary-entry:nth-child(9) {
+  background: #fff0cf;
+  border-left-color: #e8bd62;
+}
+
+/* Setmana 5: coral */
+.diary-entry:nth-child(5) {
+  background: #f9ded8;
+  border-left-color: #e99b8c;
+}
+
+/* ETIQUETES DE LES SETMANES */
+.diary-week {
+  display: inline-block;
+  background: rgba(255,255,255,0.7);
+  color: #494052;
+  padding: 8px 13px;
+  border-radius: 5px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  margin-bottom: 16px;
+}
+
+.diary-entry h2 {
+  font: 600 1.4rem/1.25 "Space Grotesk", sans-serif;
+  margin: 0 0 16px;
+  color: #292333;
+}
+
+.diary-entry p {
+  line-height: 1.85;
+  color: #4f4b53;
+  margin: 0;
+}
+
+/* MÒBILS */
+@media (max-width: 760px) {
+  .diary-page .page-kicker {
+    padding: 12px 16px;
+    font-size: 0.65rem;
+  }
+
+  .diary-entry {
+    padding: 23px 20px;
+  }
+
+  .diary-entry h2 {
+    font-size: 1.2rem;
+  }
+
+  .diary-page .lead {
+    padding: 18px;
+  }
+}
+
 
 
