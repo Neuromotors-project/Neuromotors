@@ -797,67 +797,96 @@ body .hm-hero-image img {
 }
 }
 
-/* CAPÇALERA ÚNICA DEL DIARI */
-.diary-page .page-kicker {
-  display: block;
+
+/* CAPÇALERA DEL DIARI - ESTIL NEUROMOTORS */
+.diary-hero {
+  position: relative;
   box-sizing: border-box;
   width: 100%;
-  background: #8298d8;
-  color: #26345c;
-  padding: 32px 38px 0;
-  margin: 0;
-  border-radius: 12px 35px 0 0;
-  box-shadow: 7px 7px 0 #647bb9;
+  background: #cfe5e1;
+  padding: 55px 65px;
+  margin: 15px 0 65px;
+  border-radius: 42px;
+  min-height: 390px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+/* Etiqueta superior groga */
+.diary-hero .page-kicker {
+  display: inline-block;
+  width: fit-content;
+  background: #f6e8b8;
+  color: #344943;
+  padding: 12px 22px;
+  border-radius: 30px;
+  margin: 0 0 30px;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 1.5px;
+  box-shadow: none;
 }
 
-.diary-page .page-kicker .kicker-dot {
+.diary-hero .kicker-dot {
   display: none;
 }
 
-.diary-page h1 {
-  box-sizing: border-box;
-  background: #8298d8;
-  color: #ffffff;
-  padding: 25px 38px 10px;
+/* Títol principal */
+.diary-hero h1 {
+  background: transparent;
+  color: #263d38;
+  padding: 0;
+  margin: 0 0 25px;
+  font-size: clamp(3.5rem, 7vw, 6.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+  font-weight: 700;
+  box-shadow: none;
+}
+
+.diary-hero h1 em {
+  color: #263d38;
+  font-style: normal;
+}
+
+/* Text introductori */
+.diary-hero .lead {
+  background: transparent;
+  color: #425b55;
+  max-width: 700px;
+  padding: 0;
   margin: 0;
-  font-size: clamp(3rem, 6vw, 5rem);
-  line-height: 1.02;
-  letter-spacing: -0.05em;
-  box-shadow: 7px 0 0 #647bb9;
-}
-
-.diary-page h1 em {
-  color: #fff0cf;
-}
-
-.diary-page .lead {
-  box-sizing: border-box;
-  max-width: none;
-  background: #8298d8;
-  color: #26345c;
-  padding: 15px 38px 32px;
-  margin: 0 0 20px;
   border: none;
-  border-radius: 0 0 12px 35px;
-  line-height: 1.75;
-  box-shadow: 7px 7px 0 #647bb9;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 1.15rem;
+  line-height: 1.8;
 }
 
+/* Adaptació a mòbils */
 @media (max-width: 760px) {
-  .diary-page .page-kicker {
-    padding: 25px 22px 0;
+  .diary-hero {
+    padding: 35px 25px;
+    min-height: 0;
+    border-radius: 28px;
+    margin-top: 10px;
+    margin-bottom: 45px;
   }
 
-  .diary-page h1 {
-    padding: 22px 22px 10px;
-    font-size: 2.8rem;
+  .diary-hero .page-kicker {
+    font-size: 0.65rem;
+    padding: 10px 15px;
+    margin-bottom: 25px;
   }
 
-  .diary-page .lead {
-    padding: 15px 22px 25px;
+  .diary-hero h1 {
+    font-size: 3.2rem;
+  }
+
+  .diary-hero .lead {
+    font-size: 1rem;
   }
 }
 
