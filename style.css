@@ -970,6 +970,27 @@ body .hm-hero-image img {
   }
 }
 
+/* AJUST DEFINITIU DEL CERCLE DEL DIARI */
+.orbit-map a.bubble.bubble-diary {
+  background: #a8cfb9 !important;
+  left: 20% !important;
+  top: 72% !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: 145px !important;
+  height: 145px !important;
+  border-radius: 58% 42% 45% 55% / 43% 58% 42% 57% !important;
+  rotate: -8deg;
+  z-index: 4;
+}
 
+@media (max-width: 760px) {
+  .orbit-map a.bubble.bubble-diary {
+    left: 3% !important;
+    top: 55% !important;
+    width: 112px !important;
+    height: 112px !important;
+  }
+}
 
 
