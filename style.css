@@ -768,31 +768,33 @@ body .hm-hero-image img {
 
 
 /* CERCLE DEFORMAT DEL DIARI */
-.bubble-diary {
-  background: var(--green);
+.orbit-map a.bubble.bubble-diary {
+  background: #65c9c2 !important;
   color: #263d2b;
-  left: 22%;
-  top: 58%;
+  left: 20% !important;
+  top: 72% !important;
+  right: auto !important;
+  bottom: auto !important;
   width: 145px;
   height: 145px;
   border-radius: 58% 42% 45% 55% / 43% 58% 42% 57%;
-  z-index: 3;
+  z-index: 4;
   animation-delay: -3.5s;
   rotate: -8deg;
 }
 
-.bubble-diary b {
+.orbit-map a.bubble.bubble-diary b {
   color: #263d2b;
 }
 
-/* POSICIÓ EN MÒBILS */
 @media (max-width: 760px) {
-  .bubble-diary {
-    left: 4%;
-    top: 55%;
+  .orbit-map a.bubble.bubble-diary {
+    left: 3% !important;
+    top: 55% !important;
     width: 112px;
     height: 112px;
   }
+}
 }
 
 /* CAPÇALERA ÚNICA DEL DIARI */
@@ -970,27 +972,6 @@ body .hm-hero-image img {
   }
 }
 
-/* AJUST DEFINITIU DEL CERCLE DEL DIARI */
-.orbit-map a.bubble.bubble-diary {
-  background: #65c9c2 !important;
-  left: 20% !important;
-  top: 72% !important;
-  right: auto !important;
-  bottom: auto !important;
-  width: 145px !important;
-  height: 145px !important;
-  border-radius: 58% 42% 45% 55% / 43% 58% 42% 57% !important;
-  rotate: -8deg;
-  z-index: 4;
-}
 
-@media (max-width: 760px) {
-  .orbit-map a.bubble.bubble-diary {
-    left: 3% !important;
-    top: 55% !important;
-    width: 112px !important;
-    height: 112px !important;
-  }
-}
 
 
