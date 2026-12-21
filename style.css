@@ -979,3 +979,33 @@ body .hm-hero-image img {
   margin: 0;
 }
 
+/* VALORACIÓ DE LA TASCA */
+.eq-section .eq-card video {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: contain;
+  margin: 22px auto 0;
+  border-radius: 14px;
+  box-shadow: 4px 5px 0 rgba(40, 35, 50, 0.10);
+}
+
+/* SUBAPARTATS DE LA VALORACIÓ */
+.eq-section .eq-card h3 {
+  margin-bottom: 14px;
+}
+
+.eq-section .eq-card p {
+  line-height: 1.8;
+}
+
+/* ADAPTACIÓ A MÒBILS */
+@media (max-width: 760px) {
+  .eq-section .eq-card video {
+    max-width: 100%;
+    border-radius: 10px;
+  }
+}
+
