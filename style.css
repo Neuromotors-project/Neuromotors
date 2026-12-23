@@ -1058,19 +1058,21 @@ body .hm-hero-image img {
   color: #4f4b53;
 }
 
+
 .peer-review-card img {
   display: block;
   width: 100%;
-  max-width: 230px;
+  max-width: 340px;
   height: auto;
-  max-height: 420px;
+  max-height: none;
   object-fit: contain;
   justify-self: center;
   border-radius: 10px;
   box-shadow: 3px 4px 12px rgba(40, 35, 50, 0.12);
 }
 
-/* MÒBILS */
+
+
 @media (max-width: 760px) {
   .peer-review-card {
     grid-template-columns: 1fr;
@@ -1083,7 +1085,8 @@ body .hm-hero-image img {
   }
 
   .peer-review-card img {
-    max-width: 210px;
-    max-height: 380px;
+    max-width: 100%;
+    width: 100%;
   }
 }
+
