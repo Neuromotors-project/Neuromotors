@@ -1020,16 +1020,18 @@ body .hm-hero-image img {
   margin: 60px 0;
 }
 
+
 .peer-review-card {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 230px;
+  grid-template-columns: minmax(0, 1fr) 420px;
   align-items: center;
   gap: 35px;
-  padding: 35px;
+  padding: 40px;
   border-radius: 28px 8px 28px 8px;
   background: #e5d5f1;
   box-shadow: 5px 6px 0 rgba(40, 35, 50, 0.08);
 }
+
 
 .peer-review-card:nth-child(2) {
   background: #dce8f8;
@@ -1059,10 +1061,11 @@ body .hm-hero-image img {
 }
 
 
+
 .peer-review-card img {
   display: block;
   width: 100%;
-  max-width: 340px;
+  max-width: 420px;
   height: auto;
   max-height: none;
   object-fit: contain;
@@ -1071,14 +1074,32 @@ body .hm-hero-image img {
   box-shadow: 3px 4px 12px rgba(40, 35, 50, 0.12);
 }
 
+.peer-review-images {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
 
+.peer-review-images img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+}
 
 @media (max-width: 760px) {
-  .peer-review-card {
-    grid-template-columns: 1fr;
-    padding: 24px;
-    gap: 20px;
-  }
+.peer-review-card {
+  grid-template-columns: 1fr;
+  padding: 24px;
+  gap: 20px;
+}
+
+.peer-review-card img,
+.peer-review-images img {
+  max-width: 100%;
+  width: 100%;
+}
 
   .peer-review-card h2 {
     font-size: 1.4rem;
