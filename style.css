@@ -1010,6 +1010,7 @@ body .hm-hero-image img {
 }
 
 
+
 /* =================================
    REVISIÓ ENTRE IGUALS
 ================================= */
@@ -1020,10 +1021,9 @@ body .hm-hero-image img {
   margin: 60px 0;
 }
 
-
 .peer-review-card {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 420px;
+  grid-template-columns: minmax(0, 1fr) minmax(450px, 550px);
   align-items: center;
   gap: 35px;
   padding: 40px;
@@ -1031,7 +1031,6 @@ body .hm-hero-image img {
   background: #e5d5f1;
   box-shadow: 5px 6px 0 rgba(40, 35, 50, 0.08);
 }
-
 
 .peer-review-card:nth-child(2) {
   background: #dce8f8;
@@ -1060,14 +1059,14 @@ body .hm-hero-image img {
   color: #4f4b53;
 }
 
-
-
-.peer-review-card img {
+/* IMATGES DE LES GRAELLES */
+.peer-review-card > img,
+.peer-review-images img {
   display: block;
-  width: 100%;
-  max-width: 420px;
-  height: auto;
-  max-height: none;
+  width: 100% !important;
+  max-width: 550px !important;
+  height: auto !important;
+  max-height: none !important;
   object-fit: contain;
   justify-self: center;
   border-radius: 10px;
@@ -1078,42 +1077,25 @@ body .hm-hero-image img {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
+  gap: 25px;
   width: 100%;
 }
 
-.peer-review-images img {
-  width: 100%;
-  max-width: 420px;
-  height: auto;
-}
-
+/* MÒBILS */
 @media (max-width: 760px) {
-.peer-review-card {
-  grid-template-columns: 1fr;
-  padding: 24px;
-  gap: 20px;
-}
-
-.peer-review-card img,
-.peer-review-images img {
-  max-width: 100%;
-  width: 100%;
-}
+  .peer-review-card {
+    grid-template-columns: 1fr;
+    padding: 24px;
+    gap: 20px;
+  }
 
   .peer-review-card h2 {
     font-size: 1.4rem;
   }
 
-  .peer-review-card img {
-    max-width: 100%;
-    width: 100%;
+  .peer-review-card > img,
+  .peer-review-images img {
+    width: 100% !important;
+    max-width: 100% !important;
   }
 }
-<div class="peer-review-images">
-  <img src="revisio-entre-iguals-2.png"
-       alt="Primera part de la graella de revisió de les tasques de capacitats perceptiu-motrius">
-
-  <img src="revisio-entre-iguals-4.png"
-       alt="Continuació de la graella de revisió de les tasques de capacitats perceptiu-motrius">
-</div>
