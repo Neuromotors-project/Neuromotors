@@ -1023,10 +1023,12 @@ body .hm-hero-image img {
 
 .peer-review-card {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(450px, 550px);
+  grid-template-columns: minmax(380px, 0.85fr) minmax(550px, 1.15fr);
   align-items: center;
-  gap: 35px;
-  padding: 40px;
+  gap: 45px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 55px;
   border-radius: 28px 8px 28px 8px;
   background: #e5d5f1;
   box-shadow: 5px 6px 0 rgba(40, 35, 50, 0.08);
@@ -1064,7 +1066,7 @@ body .hm-hero-image img {
 .peer-review-images img {
   display: block;
   width: 100% !important;
-  max-width: 550px !important;
+  max-width: 650px !important;
   height: auto !important;
   max-height: none !important;
   object-fit: contain;
@@ -1072,7 +1074,6 @@ body .hm-hero-image img {
   border-radius: 10px;
   box-shadow: 3px 4px 12px rgba(40, 35, 50, 0.12);
 }
-
 .peer-review-images {
   display: flex;
   flex-direction: column;
