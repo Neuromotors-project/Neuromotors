@@ -1153,3 +1153,31 @@ body .hm-hero-image img {
   background: #e1efdf !important;
   border-left: 8px solid #91b58b !important;
 }
+/* CAPÇALERA REVISIÓ ENTRE IGUALS */
+.review-hero {
+  background: #dce8d6;
+  border-radius: 34px 34px 80px 34px;
+  padding: clamp(28px, 6vw, 65px);
+  margin-bottom: 45px;
+}
+
+.review-hero .hm-kicker {
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: .76rem;
+  font-weight: 700;
+  color: #29382f;
+}
+
+.review-hero h1 {
+  font-size: clamp(2.4rem, 7vw, 5rem);
+  line-height: 1.02;
+  margin: 15px 0;
+  color: #29382f;
+}
+
+.review-hero p {
+  max-width: 620px;
+  line-height: 1.7;
+  color: #425348;
+}
