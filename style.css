@@ -1182,3 +1182,43 @@ body .hm-hero-image img {
   color: #425348;
 }
 
+
+/* CAPÇALERA REVISIÓ ENTRE IGUALS AMB IMATGE */
+
+.review-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  align-items: center;
+  gap: 35px;
+}
+
+.review-hero-content {
+  min-width: 0;
+}
+
+.review-hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.review-hero-image img {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 16px;
+}
+
+/* MÒBILS */
+@media (max-width: 760px) {
+  .review-hero {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .review-hero-image img {
+    max-width: 190px;
+  }
+}
