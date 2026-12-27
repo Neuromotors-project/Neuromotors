@@ -1100,3 +1100,29 @@ body .hm-hero-image img {
     max-width: 100% !important;
   }
 }
+
+/* SETMANES 10 A 14 */
+.diary-entry:nth-child(9) {
+  background: #fff0cf;
+  border-left-color: #e8bd62;
+}
+
+.diary-entry:nth-child(10) {
+  background: #f9ded8;
+  border-left-color: #e99b8c;
+}
+
+.diary-entry:nth-child(11) {
+  background: #dce8f8;
+  border-left-color: #8298d8;
+}
+
+.diary-entry:nth-child(12) {
+  background: #e5d5f1;
+  border-left-color: #aa83c8;
+}
+
+.diary-entry:nth-child(13) {
+  background: #e1efdf;
+  border-left-color: #91b58b;
+}
