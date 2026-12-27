@@ -1126,3 +1126,30 @@ body .hm-hero-image img {
   background: #e1efdf;
   border-left-color: #91b58b;
 }
+
+/* COLORS SETMANES 10 A 14 - DIARI */
+
+.diary-page .diary-list > .diary-entry:nth-child(9) {
+  background: #fff0cf !important;
+  border-left: 8px solid #e8bd62 !important;
+}
+
+.diary-page .diary-list > .diary-entry:nth-child(10) {
+  background: #f9ded8 !important;
+  border-left: 8px solid #e99b8c !important;
+}
+
+.diary-page .diary-list > .diary-entry:nth-child(11) {
+  background: #dce8f8 !important;
+  border-left: 8px solid #8298d8 !important;
+}
+
+.diary-page .diary-list > .diary-entry:nth-child(12) {
+  background: #e5d5f1 !important;
+  border-left: 8px solid #aa83c8 !important;
+}
+
+.diary-page .diary-list > .diary-entry:nth-child(13) {
+  background: #e1efdf !important;
+  border-left: 8px solid #91b58b !important;
+}
