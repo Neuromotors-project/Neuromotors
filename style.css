@@ -1181,3 +1181,43 @@ body .hm-hero-image img {
   line-height: 1.7;
   color: #425348;
 }
+
+/* DISTRIBUCIÓ DE LA REVISIÓ ENTRE IGUALS */
+
+.peer-review-card {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) !important;
+  align-items: center;
+}
+
+.peer-review-card .peer-review-content {
+  grid-column: 1;
+  min-width: 0;
+}
+
+.peer-review-card > img,
+.peer-review-card > .peer-review-images {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  min-width: 0;
+}
+
+.peer-review-images img {
+  width: 100% !important;
+  max-width: 650px !important;
+  height: auto !important;
+}
+
+/* MÒBILS */
+@media (max-width: 760px) {
+  .peer-review-card {
+    grid-template-columns: 1fr !important;
+  }
+
+  .peer-review-card .peer-review-content,
+  .peer-review-card > img,
+  .peer-review-card > .peer-review-images {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
