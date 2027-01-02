@@ -1293,12 +1293,12 @@ body .hm-hero-image img {
 }
 
 .lat-hero-image {
-  width: 220px;
-  min-height: 220px;
+  width: 280px;
+  min-height: 280px;
 }
 
 .lat-hero-image img {
-  width: 220px;
+  width: 280px;
   max-width: 100%;
   height: auto;
   object-fit: contain;
