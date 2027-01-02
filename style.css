@@ -1358,6 +1358,19 @@ body .hm-hero-image img {
   width: 130px;
 }
 }
+img[src="imatge-lateralitat.png"] {
+  width: 200px;       /* Ajusta aquesta mida al teu gust */
+  max-width: 100%;    /* Evita que sobresurti en pantalles petites */
+  height: auto;       /* Manté la proporció original */
+  flex-shrink: 0;     /* Evita que el text l'aixafi si està en flexbox */
+}
+
+/* En mòbils, la fa una mica més petita perquè no desquadri */
+@media (max-width: 768px) {
+  img[src="imatge-lateralitat.png"] {
+    width: 130px;
+  }
+}
 
 
 /* SECCIONS */
