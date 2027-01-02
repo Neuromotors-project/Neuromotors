@@ -1430,10 +1430,25 @@ body .hm-hero-image img {
   margin-bottom: 7px;
 }
 
-.lat-card-blue { background: #dce0f5; }
-.lat-card-red { background: #f1d9d0; }
-.lat-card-green { background: #dce8d6; }
-.lat-card-pink { background: #f3dce9; }
+.lat-card-blue {
+  background: #dce0f5;
+  border-left: 7px solid #3159a6;
+}
+
+.lat-card-red {
+  background: #f1d9d0;
+  border-left: 7px solid #bd4d4d;
+}
+
+.lat-card-green {
+  background: #dce8d6;
+  border-left: 7px solid #39815a;
+}
+
+.lat-card-pink {
+  background: #f3dce9;
+  border-left: 7px solid #bd5792;
+}
 
 /* Collage fotogràfic */
 
