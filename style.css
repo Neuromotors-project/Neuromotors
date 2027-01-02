@@ -1338,13 +1338,7 @@ body .hm-hero-image img {
   font-size: .85rem;
   font-weight: 600;
 }
-img[src*="imatge-lateralitat.png"] {
-  width: 220px !important;
-  height: auto !important;
-  max-width: none !important;
-  max-height: none !important;
-  flex-shrink: 0 !important;
-}
+
 /* CAPÇALERA EN MÒBILS */
 
 @media (max-width: 768px) {
