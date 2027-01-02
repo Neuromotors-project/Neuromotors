@@ -1552,33 +1552,27 @@ body .hm-hero-image img {
   border-radius: 28px;
   padding: 22px;
   margin-top: 22px;
-  min-height: 520px;
-  display: flex;
-  align-items: stretch;
-}
-
-.lat-collage-placeholder {
-  width: 100%;
-  min-height: 480px;
-  border: 2px dashed #9caf91;
-  border-radius: 20px;
-  background: #e6eddc;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 35px;
+  align-items: stretch;
+  gap: 0;
 }
 
-.lat-collage-placeholder h3 {
-  margin-top: 0;
-  font-size: 1.5rem;
+.lat-collage img {
+  display: block;
+  width: 100%;
+  height: 480px;
+  object-fit: contain;
+  margin: 0;
+  border-radius: 0;
 }
 
-.lat-collage-placeholder p {
-  max-width: 500px;
-  line-height: 1.7;
+.lat-collage img:first-child {
+  border-radius: 20px 20px 0 0;
+}
+
+.lat-collage img:last-child {
+  border-radius: 0 0 20px 20px;
 }
 
 /* PEU DE PÀGINA */
