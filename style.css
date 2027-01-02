@@ -1270,14 +1270,44 @@ body .hm-hero-image img {
   text-decoration: underline;
 }
 
-/* CAPÇALERA PRINCIPAL */
+
+/* CAPÇALERA DE LATERALITAT */
 
 .lat-hero {
   background: linear-gradient(135deg, #c3ddca, #a8cfb9);
   border-radius: 35px;
-  padding: clamp(28px, 6vw, 65px);
+  padding: 45px 55px;
   margin: 35px 0 75px;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 180px;
+  align-items: center;
+  gap: 30px;
+
   overflow: hidden;
+}
+
+.lat-hero-content {
+  min-width: 0;
+  grid-column: 1;
+}
+
+.lat-hero-image {
+  width: 180px;
+  min-height: 180px;
+  grid-column: 2;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lat-hero-image img {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
 .lat-kicker {
@@ -1315,6 +1345,27 @@ body .hm-hero-image img {
   font-size: .85rem;
   font-weight: 600;
 }
+
+/* CAPÇALERA EN MÒBILS */
+
+@media (max-width: 768px) {
+  .lat-hero {
+    margin: 20px 0 45px;
+    padding: 30px 20px;
+    grid-template-columns: minmax(0, 1fr) 110px;
+    gap: 12px;
+  }
+
+  .lat-hero-image {
+    width: 110px;
+    min-height: 110px;
+  }
+
+  .lat-hero-image img {
+    width: 110px;
+  }
+}
+
 
 /* SECCIONS */
 
