@@ -6,170 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Test de lateralitat | Neuromotors</title>
   <link rel="stylesheet" href="style.css">
-
-  <style>
-    .lat-page {
-      max-width: 1050px;
-      margin: 0 auto;
-      padding: 32px 22px 70px;
-      color: #29382f;
-    }
-
-    .lat-page * { box-sizing: border-box; }
-
-    .lat-nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 18px;
-      flex-wrap: wrap;
-      margin-bottom: 35px;
-    }
-
-    .lat-nav a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .lat-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-size: .9rem;
-    }
-
-    .lat-hero {
-      background: #dce8d6;
-      border-radius: 34px 34px 80px 34px;
-      padding: clamp(28px, 6vw, 65px);
-      margin-bottom: 28px;
-    }
-
-    .lat-kicker {
-      text-transform: uppercase;
-      letter-spacing: .12em;
-      font-size: .76rem;
-      font-weight: 700;
-    }
-
-    .lat-hero h1 {
-      font-size: clamp(2.4rem, 7vw, 5rem);
-      line-height: 1.02;
-      margin: 15px 0;
-    }
-
-    .lat-hero p {
-      max-width: 620px;
-      line-height: 1.7;
-    }
-
-    .lat-section { margin: 55px 0; }
-
-    .lat-section h2 {
-      font-size: clamp(1.65rem, 4vw, 2.3rem);
-      margin-bottom: 17px;
-    }
-
-    .lat-section p, .lat-section li {
-      line-height: 1.75;
-    }
-
-    .lat-card {
-      padding: 25px;
-      border-radius: 25px;
-      margin-bottom: 18px;
-    }
-
-    .lat-blue { background: #dce0f5; }
-    .lat-pink { background: #f1d9d0; }
-    .lat-green { background: #dce8d6; }
-    .lat-yellow { background: #f3e8bd; }
-
-    .lat-legend {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin: 22px 0;
-    }
-
-    .lat-person {
-      padding: 10px 15px;
-      border-radius: 25px;
-      background: white;
-      font-size: .88rem;
-      font-weight: 700;
-    }
-
-    .lat-unai { color: #3659c7; }
-    .lat-adria { color: #d33c45; }
-    .lat-roger { color: #26944f; }
-    .lat-guillem { color: #d12db2; }
-
-    .lat-grid-placeholder {
-      min-height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 30px;
-      background: #f6f0e5;
-      border: 2px dashed #9caf91;
-      border-radius: 25px;
-    }
-
-    .lat-grid-placeholder p {
-      max-width: 550px;
-    }
-
-    .lat-evaluation {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .lat-evaluation h3 { margin-top: 0; }
-
-    .lat-collage {
-      background: #f6f0e5;
-      border-radius: 28px;
-      padding: 25px;
-      min-height: 650px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-    }
-
-    .lat-collage img {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-width: 100%;
-      object-fit: contain;
-      border-radius: 14px;
-    }
-
-    .lat-collage-placeholder {
-      text-align: center;
-      max-width: 550px;
-      padding: 35px;
-    }
-
-    .lat-footer {
-      background: #29382f;
-      color: #fffdf7;
-      padding: 25px;
-      border-radius: 24px;
-      margin-top: 45px;
-    }
-
-    @media (max-width: 650px) {
-      .lat-evaluation { grid-template-columns: 1fr; }
-      .lat-nav { align-items: flex-start; }
-      .lat-links { gap: 9px; }
-      .lat-collage { min-height: 400px; padding: 12px; }
-    }
-  </style>
 </head>
 
 <body>
@@ -195,15 +31,22 @@
       observem la preferència funcional de cada participant
       en les proves de mà, peu, ull i oïda.
     </p>
+    <div class="lat-tags">
+      <span>4 participants</span>
+      <span>4 àmbits de lateralitat</span>
+      <span>Test de Jannick Niort</span>
+    </div>
   </section>
+
+  <!-- 01 GRAELLA -->
 
   <section class="lat-section">
     <h2>01 · Graella del test de lateralitat</h2>
     <p>
-      A continuació es recullen els resultats de les diferents
-      proves realitzades pels quatre membres del grup.
-      Cada participant està identificat amb un color per
-      facilitar la lectura i la comparació dels resultats.
+      La graella recull els resultats de les proves realitzades
+      pels quatre membres del grup. Cada participant està
+      identificat amb un color per facilitar la lectura
+      i la comparació dels resultats.
     </p>
 
     <div class="lat-legend">
@@ -213,14 +56,49 @@
       <span class="lat-person lat-guillem">Guillem Bardina Bernadich</span>
     </div>
 
-    <div class="lat-grid-placeholder">
-      <p>
-        <strong>Espai per a la graella del test</strong><br>
-        Insereix aquí la graella original, mantenint les marques
-        de cada participant en el seu color corresponent.
-      </p>
+    <div class="lat-table-wrap">
+      <table class="lat-table">
+        <thead>
+          <tr>
+            <th>Prova</th>
+            <th>D</th>
+            <th>I</th>
+            <th>A</th>
+            <th>O</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="lat-group"><th colspan="5">PROVES DE MÀ</th></tr>
+          <tr><td>Dibuixar</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td></td><td></td><td></td></tr>
+          <tr><td>Escriure</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td></td><td></td><td></td></tr>
+          <tr><td>Llançar una pilota</td><td><span class="lat-adria">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td><span class="lat-unai">X</span></td><td></td><td></td></tr>
+          <tr><td>Tallar amb tisores</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td></td><td></td><td></td></tr>
+          <tr><td>Utilitzar una escombra</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span></td><td><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td></td><td></td></tr>
+          <tr><td>Repartir cartes</td><td><span class="lat-unai">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td><span class="lat-adria">X</span></td><td></td><td></td></tr>
+          <tr><td>Utilitzar un raspall de dents</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td></td><td></td><td></td></tr>
+          <tr><td>Destapar un flascó</td><td><span class="lat-adria">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td><span class="lat-unai">X</span></td><td></td><td></td></tr>
+          <tr><td>Clavar amb un martell</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td></td><td></td><td></td></tr>
+          <tr><td>Pentinar-se</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td></td><td></td><td></td></tr>
+          <tr><td>Agafar una cullera per menjar</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td></td><td></td><td></td></tr>
+          <tr><td>Creuar els braços</td><td><span class="lat-roger">X</span></td><td><span class="lat-adria">X</span><span class="lat-unai">X</span><span class="lat-guillem">X</span></td><td></td><td></td></tr>
+
+          <tr class="lat-group"><th colspan="5">PROVES DE PEU</th></tr>
+          <tr><td>Saltar a peu coix</td><td><span class="lat-guillem">X</span></td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-roger">X</span></td><td></td><td></td></tr>
+          <tr><td>Colpejar una pilota</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td></td><td></td><td></td></tr>
+          <tr><td>Pujar un esglaó</td><td><span class="lat-roger">X</span></td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-guillem">X</span></td><td></td><td></td></tr>
+
+          <tr class="lat-group"><th colspan="5">PROVES D'ULL</th></tr>
+          <tr><td>Telescopi (tub)</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-roger">X</span></td><td><span class="lat-guillem">X</span></td><td></td><td></td></tr>
+          <tr><td>Paper foradat (sighting)</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-guillem">X</span></td><td><span class="lat-roger">X</span></td><td></td><td></td></tr>
+
+          <tr class="lat-group"><th colspan="5">PROVES D'OÏDA</th></tr>
+          <tr><td>Escoltar per una porta o paret</td><td><span class="lat-unai">X</span><span class="lat-adria">X</span><span class="lat-roger">X</span><span class="lat-guillem">X</span></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
+
+  <!-- 02 AVALUACIÓ -->
 
   <section class="lat-section">
     <h2>02 · Avaluació</h2>
@@ -279,19 +157,20 @@
     </div>
   </section>
 
+  <!-- 03 COLLAGE -->
+
   <section class="lat-section">
     <h2>03 · Registre fotogràfic de les proves</h2>
     <p>
-      En aquest apartat es mostra el registre fotogràfic
-      de les proves de lateralitat realitzades pels quatre
-      membres del grup.
+      Recull visual de les proves de lateralitat realitzades
+      pels quatre membres del grup.
     </p>
 
     <div class="lat-collage">
       <div class="lat-collage-placeholder">
         <h3>Collage de les proves de lateralitat</h3>
         <p>
-          Aquí hi anirà el collage amb les fotografies
+          Aquí incorporarem el collage amb les fotografies
           de les proves realitzades per cada participant.
         </p>
       </div>
@@ -301,10 +180,9 @@
   <footer class="lat-footer">
     <p><strong>Neuromotors</strong></p>
     <p>Aprendre a moure's, decidir i superar nous reptes.</p>
-    <a href="index.html" style="color:#fffdf7;">← Tornar a l'inici</a>
+    <a href="index.html">← Tornar a l'inici</a>
   </footer>
 
 </main>
 </body>
 </html>
-
