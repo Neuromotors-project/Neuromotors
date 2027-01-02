@@ -1327,30 +1327,21 @@ body .hm-hero-image img {
   font-weight: 700;
 }
 
-.lat-unai {
-  color: #3159a6;
-  font-weight: 700;
+.lat-evaluation .lat-card-blue {
+  background-color: #dce0f5 !important;
 }
 
-.lat-adria {
-  color: #bd4d4d;
-  font-weight: 700;
+.lat-evaluation .lat-card-red {
+  background-color: #f1d9d0 !important;
 }
 
-.lat-roger {
-  color: #39815a;
-  font-weight: 700;
+.lat-evaluation .lat-card-green {
+  background-color: #dce8d6 !important;
 }
 
-.lat-guillem {
-  color: #bd5792;
-  font-weight: 700;
+.lat-evaluation .lat-card-pink {
+  background-color: #f3dce9 !important;
 }
-
-.lat-person.lat-unai { background: #dce0f5; }
-.lat-person.lat-adria { background: #f1d9d0; }
-.lat-person.lat-roger { background: #dce8d6; }
-.lat-person.lat-guillem { background: #f3dce9; }
 
 /* Graella */
 
