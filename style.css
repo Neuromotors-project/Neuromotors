@@ -1221,21 +1221,24 @@ body .hm-hero-image img {
 
 
 
-/* =====================================
-   PÀGINA DE LATERALITAT
-   Disseny inspirat en HABILITATS
-===================================== */
+
+/* =========================================
+   PÀGINA DE LATERALITAT - NEUROMOTORS
+========================================= */
 
 .lat-page {
   max-width: 1050px;
   margin: 0 auto;
   padding: 32px 22px 70px;
   color: #29382f;
+  font-family: inherit;
 }
 
 .lat-page * {
   box-sizing: border-box;
 }
+
+/* NAVEGACIÓ */
 
 .lat-nav {
   display: flex;
@@ -1251,6 +1254,10 @@ body .hm-hero-image img {
   text-decoration: none;
 }
 
+.lat-nav strong {
+  font-size: 1.15rem;
+}
+
 .lat-links {
   display: flex;
   flex-wrap: wrap;
@@ -1258,11 +1265,19 @@ body .hm-hero-image img {
   font-size: .9rem;
 }
 
+.lat-links a:hover,
+.lat-footer a:hover {
+  text-decoration: underline;
+}
+
+/* CAPÇALERA PRINCIPAL */
+
 .lat-hero {
-  background: #dce8d6;
-  border-radius: 34px 34px 80px 34px;
+  background: linear-gradient(135deg, #c3ddca, #a8cfb9);
+  border-radius: 35px;
   padding: clamp(28px, 6vw, 65px);
-  margin-bottom: 28px;
+  margin: 35px 0 75px;
+  overflow: hidden;
 }
 
 .lat-kicker {
@@ -1270,24 +1285,27 @@ body .hm-hero-image img {
   letter-spacing: .12em;
   font-size: .76rem;
   font-weight: 700;
+  color: #466653;
 }
 
 .lat-hero h1 {
   font-size: clamp(2.4rem, 7vw, 5rem);
   line-height: 1.02;
-  margin: 15px 0;
+  margin: 18px 0;
+  color: #29382f;
 }
 
 .lat-hero p {
   max-width: 620px;
   line-height: 1.7;
+  font-size: 1.05rem;
 }
 
 .lat-tags {
   display: flex;
   gap: 9px;
   flex-wrap: wrap;
-  margin-top: 22px;
+  margin-top: 25px;
 }
 
 .lat-tags span {
@@ -1295,38 +1313,28 @@ body .hm-hero-image img {
   padding: 9px 14px;
   border-radius: 30px;
   font-size: .85rem;
+  font-weight: 600;
 }
 
+/* SECCIONS */
+
 .lat-section {
-  margin: 42px 0;
+  margin: 55px 0;
 }
 
 .lat-section h2 {
   font-size: clamp(1.65rem, 4vw, 2.3rem);
+  color: #29382f;
   margin-bottom: 17px;
 }
 
-.lat-section p,
-.lat-section li {
+.lat-section > p {
+  max-width: 800px;
   line-height: 1.75;
+  margin-bottom: 22px;
 }
 
-/* Llegenda de participants */
-
-.lat-legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 22px 0;
-}
-
-.lat-person {
-  display: inline-block;
-  padding: 9px 14px;
-  border-radius: 25px;
-  font-size: .85rem;
-  font-weight: 700;
-}
+/* COLORS DELS PARTICIPANTS */
 
 .lat-unai {
   color: #3159a6;
@@ -1348,12 +1356,40 @@ body .hm-hero-image img {
   font-weight: 700;
 }
 
-.lat-person.lat-unai { background: #dce0f5; }
-.lat-person.lat-adria { background: #f1d9d0; }
-.lat-person.lat-roger { background: #dce8d6; }
-.lat-person.lat-guillem { background: #f3dce9; }
+/* LLEGENDA */
 
-/* Graella */
+.lat-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.lat-person {
+  display: inline-block;
+  padding: 9px 14px;
+  border-radius: 25px;
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+.lat-person.lat-unai {
+  background: #dce0f5;
+}
+
+.lat-person.lat-adria {
+  background: #f1d9d0;
+}
+
+.lat-person.lat-roger {
+  background: #dce8d6;
+}
+
+.lat-person.lat-guillem {
+  background: #f3dce9;
+}
+
+/* GRAELLA DEL TEST */
 
 .lat-table-wrap {
   width: 100%;
@@ -1361,6 +1397,7 @@ body .hm-hero-image img {
   border-radius: 20px;
   background: #f6f0e5;
   padding: 12px;
+  margin-top: 20px;
 }
 
 .lat-table {
@@ -1386,6 +1423,7 @@ body .hm-hero-image img {
 
 .lat-table thead th {
   background: #dce8d6;
+  color: #29382f;
   font-weight: 700;
 }
 
@@ -1403,40 +1441,67 @@ body .hm-hero-image img {
   font-size: 1rem;
 }
 
-/* Targetes d'avaluació */
+/* AVALUACIÓ - TARGETES */
 
 .lat-evaluation {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  margin-top: 22px;
+  gap: 20px;
+  margin-top: 25px;
+  align-items: stretch;
 }
 
 .lat-card {
-  padding: 23px;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
   border-radius: 25px;
+  min-width: 0;
+  box-shadow: 0 5px 18px rgba(41, 56, 47, .07);
 }
 
 .lat-card h3 {
-  margin-top: 0;
-  margin-bottom: 12px;
+  margin: 0 0 15px;
+  font-size: 1.2rem;
 }
 
 .lat-card ul {
   padding-left: 20px;
-  margin-bottom: 0;
+  margin: 0;
 }
 
 .lat-card li {
-  margin-bottom: 7px;
+  line-height: 1.75;
+  margin-bottom: 10px;
 }
 
-.lat-card-blue { background: #dce0f5; }
-.lat-card-red { background: #f1d9d0; }
-.lat-card-green { background: #dce8d6; }
-.lat-card-pink { background: #f3dce9; }
+.lat-card li:last-child {
+  margin-bottom: 0;
+}
 
-/* Collage fotogràfic */
+/* COLOR DE FONS DE CADA PARTICIPANT */
+
+.lat-evaluation .lat-card-blue {
+  background-color: #dce0f5 !important;
+  border-left: 7px solid #3159a6;
+}
+
+.lat-evaluation .lat-card-red {
+  background-color: #f1d9d0 !important;
+  border-left: 7px solid #bd4d4d;
+}
+
+.lat-evaluation .lat-card-green {
+  background-color: #dce8d6 !important;
+  border-left: 7px solid #39815a;
+}
+
+.lat-evaluation .lat-card-pink {
+  background-color: #f3dce9 !important;
+  border-left: 7px solid #bd5792;
+}
+
+/* COLLAGE FOTOGRÀFIC */
 
 .lat-collage {
   background: #f6f0e5;
@@ -1464,16 +1529,26 @@ body .hm-hero-image img {
 
 .lat-collage-placeholder h3 {
   margin-top: 0;
+  font-size: 1.5rem;
 }
 
-/* Peu de pàgina */
+.lat-collage-placeholder p {
+  max-width: 500px;
+  line-height: 1.7;
+}
+
+/* PEU DE PÀGINA */
 
 .lat-footer {
   background: #29382f;
   color: #fffdf7;
-  padding: 25px;
+  padding: 28px;
   border-radius: 24px;
-  margin-top: 45px;
+  margin-top: 55px;
+}
+
+.lat-footer p {
+  line-height: 1.6;
 }
 
 .lat-footer a {
@@ -1481,19 +1556,38 @@ body .hm-hero-image img {
   text-decoration: none;
 }
 
-/* Adaptació a mòbils */
+/* ADAPTACIÓ A MÒBILS */
 
-@media (max-width: 650px) {
-  .lat-evaluation {
-    grid-template-columns: 1fr;
+@media (max-width: 768px) {
+  .lat-page {
+    padding: 20px 15px 45px;
   }
 
   .lat-nav {
     align-items: flex-start;
+    margin-bottom: 25px;
   }
 
   .lat-links {
-    gap: 9px;
+    gap: 10px;
+  }
+
+  .lat-hero {
+    margin: 20px 0 45px;
+    padding: 30px 22px;
+    border-radius: 25px;
+  }
+
+  .lat-section {
+    margin: 40px 0;
+  }
+
+  .lat-evaluation {
+    grid-template-columns: 1fr;
+  }
+
+  .lat-card {
+    padding: 22px;
   }
 
   .lat-collage {
