@@ -1218,3 +1218,348 @@ body .hm-hero-image img {
     width: 110px;
   }
 }
+
+/* =========================================
+   PÀGINA DE LATERALITAT
+   ========================================= */
+
+.lat-page {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 32px 22px 70px;
+  color: #29382f;
+}
+
+.lat-page * {
+  box-sizing: border-box;
+}
+
+/* NAVEGACIÓ */
+
+.lat-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.lat-nav a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.lat-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: .9rem;
+}
+
+.lat-links a:hover {
+  text-decoration: underline;
+}
+
+/* CAPÇALERA */
+
+.lat-hero {
+  background: #dce8d6;
+  border-radius: 34px 34px 80px 34px;
+  padding: clamp(28px, 6vw, 65px);
+  margin-bottom: 28px;
+}
+
+.lat-kicker {
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: .76rem;
+  font-weight: 700;
+}
+
+.lat-hero h1 {
+  font: 600 clamp(2.4rem, 7vw, 5rem)/1.02 "Space Grotesk", sans-serif;
+  letter-spacing: -.06em;
+  margin: 15px 0;
+  color: #29382f;
+}
+
+.lat-hero p {
+  max-width: 620px;
+  line-height: 1.7;
+  color: #425b55;
+}
+
+.lat-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 22px;
+}
+
+.lat-tags span {
+  background: rgba(255,255,255,.7);
+  padding: 9px 14px;
+  border-radius: 30px;
+  font-size: .85rem;
+}
+
+/* SECCIONS */
+
+.lat-section {
+  margin: 55px 0;
+}
+
+.lat-section h2 {
+  font: 600 clamp(1.65rem, 4vw, 2.3rem)/1.15 "Space Grotesk", sans-serif;
+  color: #29382f;
+  margin-bottom: 17px;
+}
+
+.lat-section p,
+.lat-section li {
+  line-height: 1.75;
+}
+
+/* LLEGENDA DE COLORS */
+
+.lat-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.lat-person {
+  display: inline-block;
+  padding: 10px 15px;
+  border-radius: 25px;
+  background: #fffdf8;
+  font-size: .88rem;
+  font-weight: 700;
+}
+
+.lat-unai {
+  color: #3659c7;
+}
+
+.lat-adria {
+  color: #d33c45;
+}
+
+.lat-roger {
+  color: #26944f;
+}
+
+.lat-guillem {
+  color: #d12db2;
+}
+
+/* GRAELLA */
+
+.lat-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 18px;
+  margin-top: 25px;
+  background: #fffdf8;
+  box-shadow: 0 5px 20px rgba(40, 50, 40, .06);
+}
+
+.lat-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fffdf8;
+  font-size: .95rem;
+}
+
+.lat-table th,
+.lat-table td {
+  border: 1px solid #cbd5c5;
+  padding: 12px 10px;
+  text-align: center;
+}
+
+.lat-table td:first-child {
+  text-align: left;
+  font-weight: 600;
+  min-width: 190px;
+}
+
+.lat-table thead th {
+  background: #dce8d6;
+  color: #29382f;
+  font-weight: 700;
+}
+
+.lat-table .lat-group th {
+  background: #dce8d6;
+  color: #29382f;
+  text-align: left;
+  padding: 13px;
+  letter-spacing: .06em;
+  font-weight: 700;
+}
+
+.lat-table span {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 1.15rem;
+  margin: 0 1px;
+}
+
+.lat-table .lat-unai {
+  color: #3659c7;
+}
+
+.lat-table .lat-adria {
+  color: #d33c45;
+}
+
+.lat-table .lat-roger {
+  color: #26944f;
+}
+
+.lat-table .lat-guillem {
+  color: #d12db2;
+}
+
+/* AVALUACIÓ */
+
+.lat-evaluation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.lat-card {
+  padding: 25px;
+  border-radius: 25px;
+}
+
+.lat-card h3 {
+  font: 600 1.2rem/1.3 "Space Grotesk", sans-serif;
+  margin-top: 0;
+}
+
+.lat-card ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.lat-card li {
+  margin-bottom: 9px;
+}
+
+.lat-blue {
+  background: #dce0f5;
+}
+
+.lat-pink {
+  background: #f1d9d0;
+}
+
+.lat-green {
+  background: #dce8d6;
+}
+
+.lat-yellow {
+  background: #f3e8bd;
+}
+
+/* COLLAGE FOTOGRÀFIC */
+
+.lat-collage {
+  background: #f6f0e5;
+  border-radius: 28px;
+  padding: 25px;
+  min-height: 650px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: 25px;
+}
+
+.lat-collage-placeholder {
+  text-align: center;
+  max-width: 550px;
+  padding: 35px;
+}
+
+.lat-collage-placeholder h3 {
+  font: 600 1.5rem "Space Grotesk", sans-serif;
+}
+
+.lat-collage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 14px;
+}
+
+/* PEU DE PÀGINA */
+
+.lat-footer {
+  background: #29382f;
+  color: #fffdf7;
+  padding: 25px;
+  border-radius: 24px;
+  margin-top: 45px;
+}
+
+.lat-footer a {
+  color: #fffdf7;
+  text-decoration: none;
+}
+
+.lat-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ADAPTACIÓ A MÒBILS */
+
+@media (max-width: 650px) {
+
+  .lat-page {
+    padding: 22px 16px 50px;
+  }
+
+  .lat-nav {
+    align-items: flex-start;
+  }
+
+  .lat-links {
+    gap: 9px;
+  }
+
+  .lat-evaluation {
+    grid-template-columns: 1fr;
+  }
+
+  .lat-card {
+    padding: 22px;
+  }
+
+  .lat-table {
+    font-size: .85rem;
+  }
+
+  .lat-table th,
+  .lat-table td {
+    padding: 10px 8px;
+  }
+
+  .lat-collage {
+    min-height: 400px;
+    padding: 12px;
+  }
+
+  .lat-collage-placeholder {
+    padding: 20px;
+  }
+}
